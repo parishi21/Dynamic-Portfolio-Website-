@@ -1,8 +1,8 @@
-# Dynamic Full Stack Developer Portfolio & GSAP Showcase
+# Dynamic Computer Science Student eloper Portfolio & GSAP Showcase
 
 This repository contains:
 1. **The Exact Same Original Website** (`original.html`) — Pristine, fully self-contained recreation of the *GSAP x Webflow* interactive showcase by Off Brand.
-2. **The Converted Full Stack Developer Portfolio** (`index.html`) — The exact same website transformed into a modern, high-performance portfolio for a Full Stack Developer & System Architect (using default name **Jishnu Mondal**).
+2. **The Converted Computer Science Student eloper Portfolio** (`index.html`) — The exact same website transformed into a modern, high-performance portfolio for a Computer Science Student eloper & System Architect (using default name **Parishi Maheshwari**).
 
 ---
 
@@ -21,7 +21,7 @@ Then visit:
 - Portfolio: `http://localhost:8000/` or `http://localhost:8000/index.html`
 - Original Site: `http://localhost:8000/original.html`
 
-> **Note**: Both pages include a sleek floating switcher badge in the top-right corner allowing 1-click toggling between the **Original GSAP Showcase** and the **Full Stack Developer Portfolio**.
+> **Note**: Both pages include a sleek floating switcher badge in the top-right corner allowing 1-click toggling between the **Original GSAP Showcase** and the **Computer Science Student eloper Portfolio**.
 
 ---
 
@@ -45,12 +45,12 @@ The source files consisted of `Gsap X Webflow.html` and the `Gsap X Webflow_file
 - **Inertia & Slider Fixes**: Removed stale draggable overlay proxies and reset slide states so 3D cylinder and loop slider calculations run smoothly on startup.
 - **Navigation Bar**: Section selector powered by GSAP `Flip` to glide the highlight indicator between tabs (`Flip`, `Scroll Trigger`, `Slider`, `Inertia`, `Text Effects`, `Marquee`).
 
-### Phase 3: Conversion to a Full Stack Developer Portfolio (`index.html`)
-The website was converted section-by-section to represent a top-tier Full Stack Developer and System Architect portfolio (default identity: **Jishnu Mondal**):
+### Phase 3: Conversion to a Computer Science Student eloper Portfolio (`index.html`)
+The website was converted section-by-section to represent a top-tier Computer Science Student eloper and System Architect portfolio (default identity: **Parishi Maheshwari**):
 
 | Section | Original Feature | Converted Full Stack Portfolio Feature |
 | :--- | :--- | :--- |
-| **Top Nav** | Webflow x GSAP Branding | **Jishnu Mondal // Full Stack Dev** badge, live availability indicator & section tabs |
+| **Top Nav** | Webflow x GSAP Branding | **Parishi Maheshwari // Computer Science Student ** badge, live availability indicator & section tabs |
 | **Hero (`#hero`)** | "MAKE IT MEAN MORE WITH GSAP" | **"BUILDING FULL STACK DIGITAL EXPERIENCES"** with split-character animation, interactive overview/architecture toggle, and tech stack motion stripes |
 | **Stack (`#flip`)** | Grid/List animation toggle (Hover, Resize, Timeline) | **Tech Stack & System Domains** (Frontend, Backend, Databases, Cloud & DevOps, Real-Time Streams, Security & Performance) with GSAP `Flip` transition |
 | **Architecture (`#scrolltrigger`)** | Pinned media grow animation | **"SYSTEM ARCHITECTURE"** — High-throughput distributed telemetry showcase scaling from card to full-screen view |
@@ -65,7 +65,7 @@ The website was converted section-by-section to represent a top-tier Full Stack 
 ## 📂 File Architecture
 ```
 Dynamic Portfolio Website/
-├── index.html                   # Converted Full Stack Developer Portfolio (Jishnu Mondal)
+├── index.html                   # Converted Computer Science Student eloper Portfolio (Parishi Maheshwari)
 ├── original.html                # Exact identical recreation of the original GSAP showcase
 ├── Gsap X Webflow.html          # Original unmodified browser-saved HTML
 ├── Gsap X Webflow_files/        # All local styles, scripts, fonts, images, and video
@@ -86,3 +86,4 @@ Dynamic Portfolio Website/
 └── README.md                    # Project documentation
 ```
 
+# Parishi-portfolio
