@@ -68,7 +68,7 @@ html = html.replace('prev.addEventListener("click", () => {\n    loop.previous(s
 footer_contact_markup = '''<div class="footer-contact-bar" style="margin-top: 40px; padding: 24px; border: 1px solid rgba(255,255,255,0.12); border-radius: 16px; background: rgba(255,255,255,0.03); display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px;">
   <div>
     <div style="font-family: 'Anton', sans-serif; font-size: 20px; letter-spacing: 0.05em; text-transform: uppercase;">ALEX MORGAN</div>
-    <div style="font-size: 13px; opacity: 0.7; margin-top: 4px;">Full Stack Developer & System Architect • New York / Remote</div>
+    <div style="font-size: 13px; opacity: 0.7; margin-top: 4px;">Computer Science Student eloper & System Architect • New York / Remote</div>
   </div>
   <div style="display: flex; gap: 12px; flex-wrap: wrap;">
     <a href="mailto:alex.morgan.dev@gmail.com" class="btn" style="text-decoration: none; padding: 10px 18px; border-radius: 999px; background: #10CD00; color: #000; font-weight: 600; font-size: 13px; display: inline-flex; align-items: center; gap: 6px;">

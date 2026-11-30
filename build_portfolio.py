@@ -4,10 +4,10 @@ with open('original.html', 'r', encoding='utf-8') as f:
     html = f.read()
 
 # 1. Update Title and Meta Tags
-html = html.replace('<title>Gsap X Webflow</title>', '<title>Alex Morgan — Full Stack Developer & System Architect</title>')
-html = re.sub(r'<meta content=\"[^\"]*\" name=\"description\">', '<meta content=\"Portfolio of Alex Morgan — Full Stack Developer & System Architect. Building scalable distributed systems, cloud architectures, and fluid interactive web applications.\" name=\"description\">', html)
-html = re.sub(r'<meta content=\"Gsap X Webflow\" property=\"og:title\">', '<meta content=\"Alex Morgan — Full Stack Developer & System Architect\" property=\"og:title\">', html)
-html = re.sub(r'<meta content=\"Gsap X Webflow\" name=\"twitter:title\">', '<meta content=\"Alex Morgan — Full Stack Developer & System Architect\" name=\"twitter:title\">', html)
+html = html.replace('<title>Gsap X Webflow</title>', '<title>Alex Morgan — Computer Science Student eloper & System Architect</title>')
+html = re.sub(r'<meta content=\"[^\"]*\" name=\"description\">', '<meta content=\"Portfolio of Alex Morgan — Computer Science Student eloper & System Architect. Building scalable distributed systems, cloud architectures, and fluid interactive web applications.\" name=\"description\">', html)
+html = re.sub(r'<meta content=\"Gsap X Webflow\" property=\"og:title\">', '<meta content=\"Alex Morgan — Computer Science Student eloper & System Architect\" property=\"og:title\">', html)
+html = re.sub(r'<meta content=\"Gsap X Webflow\" name=\"twitter:title\">', '<meta content=\"Alex Morgan — Computer Science Student eloper & System Architect\" name=\"twitter:title\">', html)
 
 # 2. Update switcher banner for index.html
 original_switcher = '''<div class="site-switcher-banner">
@@ -33,7 +33,7 @@ nav_brand_original = '''<div class="logo-banner-w"><svg xmlns="http://www.w3.org
 nav_brand_new = '''<div class="logo-banner-w" style="display:flex; align-items:center; gap:16px;">
   <a href="#hero" style="text-decoration:none; color:inherit; display:flex; align-items:center; gap:10px;">
     <span style="font-family:'Anton',sans-serif; font-size:22px; letter-spacing:0.04em; color:currentColor; text-transform:uppercase;">ALEX MORGAN</span>
-    <span style="font-family:'Worksans',sans-serif; font-size:10px; font-weight:600; padding:3px 8px; border-radius:99px; background:rgba(16,205,0,0.18); border:1px solid rgba(16,205,0,0.35); color:#10CD00; letter-spacing:0.06em; text-transform:uppercase;">FULL STACK DEV</span>
+    <span style="font-family:'Worksans',sans-serif; font-size:10px; font-weight:600; padding:3px 8px; border-radius:99px; background:rgba(16,205,0,0.18); border:1px solid rgba(16,205,0,0.35); color:#10CD00; letter-spacing:0.06em; text-transform:uppercase;">Computer Science Student </span>
   </a>
   <div class="x-divider" style="opacity:0.3;">/</div>
   <svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 101 17" fill="none" class="svg _wf-logo">'''
@@ -65,9 +65,9 @@ hero_new_btn = '<a data-module="btn" href="#slider" class="btn-link w-inline-blo
 html = html.replace(hero_orig_btn, hero_new_btn)
 
 # Stripes text in Hero
-html = html.replace('<div class="hero-stripe-text">SCROLL INTERACTIONS</div>', '<div class="hero-stripe-text">REACT 19 • NEXT.JS 15 • TYPESCRIPT • TAILWIND CSS • GSAP</div>')
-html = html.replace('<div class="hero-stripe-text">TEXT&nbsp;EFFECTS</div>', '<div class="hero-stripe-text">NODE.JS • FASTAPI • PYTHON • GO • GRAPHQL • REST APIS</div>')
-html = html.replace('<div class="hero-stripe-text">SLIDERS</div>', '<div class="hero-stripe-text">POSTGRESQL • REDIS • MONGODB • PRISMA • DOCKER • K8S</div>')
+html = html.replace('<div class="hero-stripe-text">SCROLL INTERACTIONS</div>', '<div class="hero-stripe-text">REACT 19 • NEXT.JS 15 •  •  • GSAP</div>')
+html = html.replace('<div class="hero-stripe-text">TEXT&nbsp;EFFECTS</div>', '<div class="hero-stripe-text"> • FASTAPI • PYTHON • GO • GRAPHQL • REST APIS</div>')
+html = html.replace('<div class="hero-stripe-text">SLIDERS</div>', '<div class="hero-stripe-text">POSTGRESQL • REDIS •  • PRISMA •  • K8S</div>')
 html = html.replace('<div class="hero-stripe-text">Inertia Inertia</div>', '<div class="hero-stripe-text">AWS CLOUD • TERRAFORM • CI/CD • DISTRIBUTED SYSTEMS</div>')
 html = html.replace('<div class="hero-stripe-text">MARQUEES</div>', '<div class="hero-stripe-text">KAFKA • WEBSOCKETS • MICROSERVICES • ZERO-TRUST</div>')
 
@@ -112,7 +112,7 @@ html = html.replace('<h3 class="font-c size-md" style="touch-action: pan-y;">ATT
 html = html.replace('<div style="touch-action: pan-y;">GSAP sharpens focus with smooth animations, drawing attention to your message for a lasting, memorable impact.</div>', '<div style="touch-action: pan-y;">Real-time analytics engine visualizing 100k+ events/second with sub-second aggregate OLAP queries and 60fps canvas graphs.</div>')
 
 # Slide 3
-html = html.replace('<div style="touch-action: pan-y;">Expressive</div>', '<div style="touch-action: pan-y;">TypeScript • Docker • K8s</div>')
+html = html.replace('<div style="touch-action: pan-y;">Expressive</div>', '<div style="touch-action: pan-y;"> •  • K8s</div>')
 html = html.replace('<h3 class="font-c size-md" style="touch-action: pan-y;">Motion</h3>', '<h3 class="font-c size-md" style="touch-action: pan-y;">DEVFLOW IDE</h3>')
 html = html.replace('<div style="touch-action: pan-y;">GSAP infuses elements with expressive motion, transforming static pages into emotional, engaging journeys.</div>', '<div style="touch-action: pan-y;">Browser-based development environment with instant container spins, collaborative live editing, and terminal WebSockets.</div>')
 
@@ -158,7 +158,7 @@ html = html.replace('Split, animate, reveal', 'Engineering Principles & Tenets')
 html = html.replace('Animate each one independently. It’s all motion, no compromise: screen readers and search engines still see the original text.', 'Software engineering is an art of managing complexity. These principles guide every architecture decision, code review, and user experience I construct.')
 
 # 11. Update Marquee Section (#marquee)
-html = html.replace('<div class="marquee-line" data-marquee="line"><div class="marquee-text font-c">SCROLLTRIGGER MARQUEE MARQUEE SCROLLTRIGGER</div>', '<div class="marquee-line" data-marquee="line"><div class="marquee-text font-c">TYPESCRIPT • REACT • NEXT.JS • NODE.JS • PYTHON • DOCKER • AWS • GRAPHQL • POSTGRESQL • GSAP • TAILWIND • REDIS</div>')
+html = html.replace('<div class="marquee-line" data-marquee="line"><div class="marquee-text font-c">SCROLLTRIGGER MARQUEE MARQUEE SCROLLTRIGGER</div>', '<div class="marquee-line" data-marquee="line"><div class="marquee-text font-c"> • REACT • NEXT.JS •  • PYTHON •  • AWS • GRAPHQL • POSTGRESQL • GSAP • TAILWIND • REDIS</div>')
 html = html.replace('<div class="marquee-line _w-img" data-marquee="line"><div class="marquee-text font-c">SCROLLTRIGGER MARQUEE MARQUEE SCROLLTRIGGER</div>', '<div class="marquee-line _w-img" data-marquee="line"><div class="marquee-text font-c">DISTRIBUTED SYSTEMS • MICROSERVICES • EVENT-DRIVEN KAFKA • CLOUD NATIVE • WEBSOCKETS • SYSTEM ARCHITECTURE</div>')
 
 # Marquee Explainer
@@ -183,19 +183,19 @@ enhanced_copy_js = '''      btn.onclick = async (evt) => {
           const secId = parentSec ? parentSec.id : "";
           
           if (secId === "flip") {
-            copyContent = "ALEX MORGAN // FULL STACK TECH STACK\\nFrontend: React 19, Next.js 15, TypeScript, Tailwind, GSAP, WebGL\\nBackend: Node.js, Express, Go, Python (FastAPI), REST, GraphQL, gRPC\\nDatabases: PostgreSQL, Redis, MongoDB, Prisma ORM, Kafka\\nDevOps: Docker, Kubernetes, AWS, Terraform, GitHub Actions\\nContact: alex.morgan.dev@gmail.com";
+            copyContent = "ALEX MORGAN // FULL STACK TECH STACK\\nFrontend: React 19, Next.js 15, , Tailwind, GSAP, WebGL\\nBackend: , Express, Go, Python (FastAPI), REST, GraphQL, gRPC\\nDatabases: PostgreSQL, Redis, , Prisma ORM, Kafka\\nDevOps: , Kubernetes, AWS, Terraform, GitHub Actions\\nContact: alex.morgan.dev@gmail.com";
           } else if (secId === "scrolltrigger") {
             copyContent = "SYSTEM ARCHITECTURE BLUEPRINT\\nThroughput: 100k+ events/sec | P99 Latency: <50ms | Uptime: 99.99%\\nArchitecture: Microservices + Event Sourcing (Kafka) + Edge Invalidation\\nSecurity: Zero-Trust OAuth 2.0 / JWT + Cloudflare WAF\\nArchitect: Alex Morgan (alex.morgan.dev@gmail.com)";
           } else if (secId === "slider") {
-            copyContent = "FEATURED FULL STACK PROJECTS — ALEX MORGAN\\n1. Nexus AI Platform (Next.js 15, FastAPI, LangChain, PostgreSQL)\\n2. Pulse Telemetry (React, Go, ClickHouse, WebSockets)\\n3. DevFlow Cloud IDE (TypeScript, Docker, Kubernetes)\\n4. HyperSync DB (Rust WASM, IndexedDB, CRDTs)\\n5. Aether Commerce (Next.js, GraphQL, Stripe, Redis)\\nPortfolio: https://alexmorgan.dev";
+            copyContent = "FEATURED FULL STACK PROJECTS — ALEX MORGAN\\n1. Nexus AI Platform (Next.js 15, FastAPI, LangChain, PostgreSQL)\\n2. Pulse Telemetry (React, Go, ClickHouse, WebSockets)\\n3. DevFlow Cloud IDE (, , Kubernetes)\\n4. HyperSync DB (Rust WASM, IndexedDB, CRDTs)\\n5. Aether Commerce (Next.js, GraphQL, Stripe, Redis)\\nPortfolio: https://alexmorgan.dev";
           } else if (secId === "inertia") {
             copyContent = "ALEX MORGAN — SENIOR FULL STACK ARCHITECT\\nExperience: 8+ years building enterprise cloud & high-traffic web applications\\nSpecialties: Distributed Systems, Next.js / React, Microservices, Cloud Infra\\nEmail: alex.morgan.dev@gmail.com | GitHub: github.com/alexmorgan-dev";
           } else if (secId === "text") {
             copyContent = "ENGINEERING PRINCIPLES\\n1. Pixel-Perfect Craft (Sub-pixel typography, 60fps animations)\\n2. Decoupled Architecture (Modular, strictly typed, test-driven)\\n3. High Resilience (Fault tolerant, self-healing, 99.99% uptime)\\n4. Developer Ergonomics (Automated CI/CD, comprehensive telemetry)\\n5. Edge Performance (Global serverless caching with sub-50ms TTFB)";
           } else if (secId === "marquee") {
-            copyContent = "FULL STACK TOOLKIT: TypeScript, Next.js, React, Node.js, Python, Go, Docker, Kubernetes, AWS, PostgreSQL, Redis, Kafka, GSAP, Tailwind CSS.";
+            copyContent = "FULL STACK TOOLKIT: , Next.js, React, , Python, Go, , Kubernetes, AWS, PostgreSQL, Redis, Kafka, GSAP, .";
           } else {
-            copyContent = "Alex Morgan — Full Stack Developer & Architect (alex.morgan.dev@gmail.com)";
+            copyContent = "Alex Morgan — Computer Science Student eloper & Architect (alex.morgan.dev@gmail.com)";
           }
 
           if (navigator.clipboard && navigator.clipboard.writeText) {
